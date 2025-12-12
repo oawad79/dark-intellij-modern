@@ -1,0 +1,21 @@
+{
+  "name": "dark-intellij-modern",
+  "displayName": "Dark Intellij Modern",
+  "description": "A marriage between Dark Modern and Dracula Intellij",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.107.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Dark Intellij Modern",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Dark Intellij Modern-color-theme.json"
+      }
+    ]
+  }
+}
